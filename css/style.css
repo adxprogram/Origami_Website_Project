@@ -1,0 +1,526 @@
+/* Add the Google Fonts */
+@font-face {
+    font-family: 'Aubrey';
+    src: url('fonts/Aubrey/Aubrey-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/Roboto/static/Roboto-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/Roboto/static/Roboto-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+:root {
+  --darkpink: #E94E77;
+  --lighttan: #EEEBE6;
+  --rose: #D68189;
+  --tan: #C6A49A;
+  --ivory: #E3CFB4;
+}
+
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HOUSE OF ORIGAMI LOGO ON TOP LEFT */
+.logo {
+  float: left;
+  width: 350px;
+  height: auto;
+  margin-left: 30px;
+}
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: #333333;
+}
+
+
+/*----------- ALL THIS RULE FOR MENU -----------*/
+
+.main-header {
+    width: 100%;
+    padding: 20px 0;
+    overflow: hidden;
+    border-bottom: 1px solid transparent;
+}
+
+.main-header div {
+  float: right;
+  margin-right: 30px;
+}
+
+/* FOR MAKING AN UL A HORIZONTAL AND NO BULLET | MENU */
+.main-header ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+/* FOR SPACING BETWEEN AND MAKE LIST HORIZONTAL | MENU */
+.main-header ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+/* DESIGN OF MENU*/
+.main-header ul li a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--rose);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Changes color to dark pink and moves buttom upward with transform*/
+.main-header ul li a:hover {
+  background-color: var(--darkpink); 
+  transform: translateY(-5px); 
+}
+
+/*------------------------------------------------*/
+
+/* WELCOME TO HOUSE OF ORIGAMI | BLACK*/
+#header {
+  font-family: 'Aubrey', serif;
+  color: var(--black);
+  text-align: center;
+  margin: 90px 0 20px 0; /*top, right, bottom (to have little space between welcome... and description), left*/ 
+  font-size: 25px;
+}
+
+/* ALIGNMENT OF TEXTS TO MIDDLE*/
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 18px; 
+}
+
+
+/* DEFAULT DESCRIPTION | BLACK*/
+.description-text {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  margin-bottom: 60px;
+  text-align: left;
+  margin-top: 0;
+}
+
+/* TEXT SPACING */
+.spaced-text {
+    letter-spacing: 23px;
+    text-transform: uppercase;
+    display: block;
+    font-weight: normal;
+}
+
+/* DEFAULT LESSON TITLE DESCRIPTION | BLACK*/
+.lesson-title-description {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-top: 0;
+}
+
+/* FOR THE IMAGE ON FEATURED LESSON */
+.image-style {
+  width: 100%;           
+  max-width: 1000px;  
+  display: block;      
+  margin: 0 auto;      
+  border-radius: 20px;   
+  
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* OWN CONTAINER FOR THE FEATURED LESSON */
+.featured-container {
+    max-width: 1000px; 
+    margin: 0 auto;    
+}
+
+
+/*----------- FEATURED SECTION -----------*/
+
+/* TO MAKE OR SEPARATE IT SIDE BY SIDE */
+.featured-overflow-container {
+  overflow: hidden;
+  text-align: left;
+  margin-top: 40px;
+
+}
+
+/* SETTING WIDTH */
+.lesson-details {
+  float: left;
+  width: 60%;
+}
+
+.lesson-details h3 {
+    margin-bottom: 15px;
+}
+
+.lesson-details ol {
+    margin: 15px 0 15px 25px;
+    font-size: 0.9em;
+}
+
+.lessons-header {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* The Enrollment Box Styling */
+.enroll-box {
+    float: right;
+    width: 330px;
+    background-color: var(--tan);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+/*----------- PRICE TAG -----------*/
+
+.price-tag {
+    background-color: var(--ivory);
+    color: var(--darkpink);
+    font-size: 2.5em;
+    font-weight: bold;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin: 20px auto;
+
+
+    line-height: 100px;
+    text-align: center;
+}
+
+.price-amount::before {
+  content: "$";
+  font-size: 0.5em;
+  vertical-align: top;
+}
+
+
+
+.join-btn {
+    display: inline-block;
+    background-color: var(--darkpink);
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    transform: scale(1.05);
+}
+
+
+/* THE STORY DESCRIPTION AFTER THE JOIN NOW */
+.story-section {
+  margin: 60px auto;
+  max-width: 860px;
+  line-height: 1.6;
+  font-family: 'Roboto', sans-serif;
+  text-align: left;
+}
+
+
+/* MASTER CLASS SECTION */
+.masterclass-section {
+    background-color: var(--lighttan);
+    padding: 70px 0; 
+    margin-bottom: 0; 
+}
+
+.masterclass-title-container {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    text-align: center; 
+}
+
+
+.featured-lesson-section {
+  background-color: var(--lighttan);
+  padding: 70px 0;
+  text-align: center;
+}
+
+.lessons-floated-cards {
+    max-width: 1000px;   
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.lesson-card {
+    background: white;
+    padding: 10px;   
+    border-radius: 15px;
+    float: left;
+    width: 22%;     
+    margin: 1.5%;    
+    text-align: center;
+}
+
+.lesson-card-image-style {
+    width: 90%;      
+    border-radius: 10px;
+    margin: 0 auto 10px auto; 
+    display: block;
+}
+
+.lesson-description {
+    font-size: 13px;  
+    text-align: left;
+    line-height: 1.4;
+    min-height: 170px;
+    padding: 0 5px; 
+}
+
+.links {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+/* Skill pink box */
+.lesson-card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.skill-badge {
+    background-color: var(--darkpink);
+    color: white;
+    width: 100px;
+    margin: 0 100px 0 0;
+    padding: 3px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.skill-badge .score {
+    display: block;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.skill-badge .label {
+    display: block;
+    font-size: 11px;
+    color: #000;
+    font-weight: bold;
+}
+
+
+
+/* FOOTER */
+
+
+
+/* Footer Float Styling */
+.main-footer {
+    background-color: var(--tan);
+    padding: 10px 0;
+    clear: both;
+}
+
+.footer-container {
+    max-width: auto; 
+    margin: 0 auto; 
+    overflow: hidden; 
+    padding: 0 40px;  
+}
+
+.footer-left {
+    float: left;
+    width: 50%;
+    text-align: left;
+}
+
+.footer-logo {
+    float: left;
+    width: 200px;
+    margin-right: 20px;
+    margin-top: 10px;    
+}
+
+.footer-address {
+    float: left;
+    font-size: 11px;
+    line-height: 1.4;
+    padding-top: 10px;
+}
+
+.footer-right {
+    float: right;
+    width: 50%;
+    text-align: right;
+    font-size: 11px;
+    padding-top: 25px; 
+}
+
+.footer-right p {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* ABOUT PAGE BACKGROUND WITH IMAGE */
+#about-header-bar {
+    background-color: var(--tan);
+    background-image: url('../origami-images/images/bg_tile.png');
+    background-blend-mode:normal;
+
+    background-repeat: repeat;;
+    background-size: 150px;
+    background-position: center;
+    padding: 20px 0;
+    width: 100%;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#about-head-text {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: white;
+  margin-left: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.205);
+  margin: 0;
+}
+
+#origami-masters-section {
+  padding: 80px 0;
+}
+
+.masters-container {
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.master-profile {
+    display: inline-block;
+    vertical-align: top;
+    width: 250px;
+    margin: 0 10px;
+}
+
+.master-profile img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.master-profile h4 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+
+.master-profile p {
+    font-size: 12px;
+    color: #666;
+}
+
+
+
+
+
+/* SCHOOL MASTERS */
+
+#school-masters-section {
+  padding: 80px 0;
+  background-color: var(--lighttan);
+  text-align: center;
+}
+
+.masters-grid-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+
+/* LEFT SIDE: THE BIG SQUARE */
+.featured-master {
+    float: left;
+    width: 45%;
+    text-align: center;
+}
+
+.featured-master img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 30px;
+}
+
+/* THE SMALL CIRCLES */
+.masters-grid-group {
+    float: right;
+    width: 50%;
+    text-align: left;
+}
+
+.small-master {
+    display: inline-block;
+    width: 45%;
+    margin-bottom: 30px;
+    vertical-align: top;
+    text-align: center;
+}
+
+.small-master img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0px;
+}
+
+.small-master h4, .featured-master h4 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.small-master p, .featured-master p {
+    font-size: 11px;
+    color: #555;
+}
